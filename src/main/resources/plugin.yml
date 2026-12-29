@@ -40,12 +40,6 @@ commands:
   quest:
     description: Open quest GUI
     usage: /quest
-  register:
-    description: Register akun
-    usage: /register <password> <password>
-  login:
-    description: Login akun
-    usage: /login <password>
   back:
     description: Teleport ke lokasi terakhir mati
     usage: /back
