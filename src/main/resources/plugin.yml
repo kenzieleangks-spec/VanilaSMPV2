@@ -1,0 +1,88 @@
+name: VanilaSMP
+version: 2.0.0
+main: com.vanilasmp.VanilaSMP
+api-version: "1.21"
+authors:
+  - DeepSeek
+  - ChatGPT
+  - Kenzie
+  - DrNezza
+description: VanilaSMP V2 Mega Update - 100 Ranks, Quest, Login Security, TPA, Back, RTP, Spawn, Guide, Anti-Cheat
+
+commands:
+  stats:
+    description: Open stats GUI
+    usage: /stats
+  top:
+    description: Open leaderboard GUI
+    usage: /top
+  ranks:
+    description: Open ranks list GUI
+    usage: /ranks
+  clearlag:
+    description: Force clear lag
+    permission: vanilasmp.admin
+    usage: /clearlag
+  sethome:
+    description: Set home location
+    usage: /sethome [nama]
+  home:
+    description: Open home GUI
+    usage: /home
+  delhome:
+    description: Delete home
+    usage: /delhome [nama]
+  listhome:
+    description: List your homes
+  guide:
+    description: Open guide GUI
+    usage: /guide
+  quest:
+    description: Open quest GUI
+    usage: /quest
+  register:
+    description: Register akun
+    usage: /register <password> <password>
+  login:
+    description: Login akun
+    usage: /login <password>
+  back:
+    description: Teleport ke lokasi terakhir mati
+    usage: /back
+  tpa:
+    description: Minta teleport ke pemain lain
+    usage: /tpa <player>
+  tpaccept:
+    description: Terima permintaan teleport
+    usage: /tpaccept
+  tpdeny:
+    description: Tolak permintaan teleport
+    usage: /tpdeny
+  rtp:
+    description: Random teleport di Overworld
+    usage: /rtp
+  spawn:
+    description: Teleport ke spawn
+    usage: /spawn
+  setspawn:
+    description: Set lokasi spawn
+    permission: vanilasmp.admin
+    usage: /setspawn
+  msg:
+    description: Kirim pesan private
+    usage: /msg <player> <pesan>
+  tell:
+    description: Kirim pesan private
+    usage: /tell <player> <pesan>
+  r:
+    description: Balas pesan private terakhir
+    usage: /r <pesan>
+  bc:
+    description: Broadcast ke layar semua pemain
+    permission: vanilasmp.admin
+    usage: /bc <pesan>
+
+permissions:
+  vanilasmp.admin:
+    description: Admin permission
+    default: op
