@@ -1,0 +1,368 @@
+ranks:
+  - name: "Newbie"
+    points: 0
+  - name: "Rookie"
+    points: 100
+  - name: "Citizen"
+    points: 250
+  - name: "Explorer"
+    points: 450
+  - name: "Veteran"
+    points: 700
+  - name: "Challenger"
+    points: 1000
+  - name: "Warrior"
+    points: 1350
+  - name: "Knight"
+    points: 1750
+  - name: "Elite"
+    points: 2200
+  - name: "Master"
+    points: 2700
+  - name: "Grandmaster"
+    points: 3250
+  - name: "Legend"
+    points: 3850
+  - name: "Noble"
+    points: 4500
+  - name: "Sultan"
+    points: 5200
+  - name: "Ruler"
+    points: 6000
+  - name: "King"
+    points: 6850
+  - name: "Emperor"
+    points: 7800
+  - name: "Overlord"
+    points: 8800
+  - name: "Titan"
+    points: 9900
+  - name: "Immortal"
+    points: 11100
+  - name: "Celestial"
+    points: 12400
+  - name: "Mythic"
+    points: 13800
+  - name: "Ascendant"
+    points: 15300
+  - name: "Supreme"
+    points: 16900
+  - name: "God"
+    points: 18600
+  - name: "Demigod"
+    points: 20400
+  - name: "Deity"
+    points: 22300
+  - name: "Eternal"
+    points: 24300
+  - name: "Transcendent"
+    points: 26400
+  - name: "Voidborn"
+    points: 28600
+  - name: "Cosmic"
+    points: 30900
+  - name: "Starborn"
+    points: 33300
+  - name: "Celestial Lord"
+    points: 35800
+  - name: "Primordial"
+    points: 38400
+  - name: "Archon"
+    points: 41100
+  - name: "Omnipotent"
+    points: 43900
+  - name: "Creator"
+    points: 46800
+  - name: "Infinity"
+    points: 49800
+  - name: "Absolute"
+    points: 52900
+  - name: "Legendary God"
+    points: 56100
+  - name: "Mythical"
+    points: 59400
+  - name: "Ancient"
+    points: 62800
+  - name: "Phantom"
+    points: 66300
+  - name: "Spectral"
+    points: 69900
+  - name: "Astral"
+    points: 73600
+  - name: "Ethereal"
+    points: 77400
+  - name: "Arcane"
+    points: 81300
+  - name: "Enigma"
+    points: 85300
+  - name: "Paradox"
+    points: 89400
+  - name: "Nebula"
+    points: 93600
+  - name: "Supernova"
+    points: 97900
+  - name: "Quasar"
+    points: 102300
+  - name: "Pulsar"
+    points: 106800
+  - name: "Galactic"
+    points: 111400
+  - name: "Interstellar"
+    points: 116100
+  - name: "Multiversal"
+    points: 120900
+  - name: "Dimensional"
+    points: 125800
+  - name: "Quantum"
+    points: 130800
+  - name: "Chronos"
+    points: 135900
+  - name: "Timeless"
+    points: 141100
+  - name: "Voidwalker"
+    points: 146400
+  - name: "Abyssal"
+    points: 151800
+  - name: "Netherlord"
+    points: 157300
+  - name: "Enderlord"
+    points: 162900
+  - name: "Dragonborn"
+    points: 168600
+  - name: "Titanlord"
+    points: 174400
+  - name: "Godslayer"
+    points: 180300
+  - name: "Worldbreaker"
+    points: 186300
+  - name: "Starforged"
+    points: 192400
+  - name: "Sunlord"
+    points: 198600
+  - name: "Moonlord"
+    points: 204900
+  - name: "Eclipse"
+    points: 211300
+  - name: "Zenith"
+    points: 217800
+  - name: "Apex"
+    points: 224400
+  - name: "Sovereign"
+    points: 231100
+  - name: "Monarch"
+    points: 237900
+  - name: "Overbeing"
+    points: 244800
+  - name: "Hyperion"
+    points: 251800
+  - name: "Kronos"
+    points: 258900
+  - name: "Olympian"
+    points: 266100
+  - name: "Celestial Emperor"
+    points: 273400
+  - name: "Void Emperor"
+    points: 280800
+  - name: "Cosmic Emperor"
+    points: 288300
+  - name: "Omniversal"
+    points: 295900
+  - name: "Infinity Lord"
+    points: 303600
+  - name: "Beyond"
+    points: 311400
+  - name: "Transcendence"
+    points: 319300
+  - name: "Ascension"
+    points: 327300
+  - name: "Genesis"
+    points: 335400
+  - name: "Apocalypse"
+    points: 343600
+  - name: "Ragnarok"
+    points: 351900
+  - name: "Armageddon"
+    points: 360300
+  - name: "Eternity"
+    points: 368800
+  - name: "Infinitum"
+    points: 377400
+  - name: "Ultimatum"
+    points: 386100
+  - name: "Supremacy"
+    points: 394900
+  - name: "Absolute God"
+    points: 403800
+  - name: "Omniverse God"
+    points: 412800
+
+points:
+  break_block: 12
+  place_block: 12
+  craft_item: 24
+  mob_kill: 60
+  player_kill: 25
+  daily_login: 50
+
+quests:
+  daily:
+    - id: "miner"
+      name: "Miner"
+      task: "Break 100 stone/ore blocks"
+      type: "BREAK_BLOCK"
+      target: 100
+      reward-points: 50
+      reward-item: "IRON_INGOT"
+      reward-amount: 5
+    - id: "lumberjack"
+      name: "Lumberjack"
+      task: "Chop 50 logs"
+      type: "BREAK_LOG"
+      target: 50
+      reward-points: 40
+      reward-item: "OAK_PLANKS"
+      reward-amount: 8
+    - id: "hunter"
+      name: "Hunter"
+      task: "Kill 20 hostile mobs"
+      type: "KILL_MOB"
+      target: 20
+      reward-points: 50
+      reward-item: "GOLD_INGOT"
+      reward-amount: 3
+    - id: "builder"
+      name: "Builder"
+      task: "Place 50 blocks"
+      type: "PLACE_BLOCK"
+      target: 50
+      reward-points: 30
+      reward-item: "COBBLESTONE"
+      reward-amount: 16
+    - id: "crafter"
+      name: "Crafter"
+      task: "Craft 10 items"
+      type: "CRAFT_ITEM"
+      target: 10
+      reward-points: 30
+      reward-item: "IRON_PICKAXE"
+      reward-amount: 2
+    - id: "explorer"
+      name: "Explorer"
+      task: "Walk 500 blocks"
+      type: "WALK"
+      target: 500
+      reward-points: 25
+      reward-item: "BREAD"
+      reward-amount: 4
+    - id: "survivor"
+      name: "Survivor"
+      task: "Play 30 minutes"
+      type: "PLAYTIME"
+      target: 30
+      reward-points: 60
+      reward-item: "DIAMOND"
+      reward-amount: 1
+    - id: "farmer"
+      name: "Farmer"
+      task: "Harvest 30 crops"
+      type: "HARVEST"
+      target: 30
+      reward-points: 30
+      reward-item: "WHEAT"
+      reward-amount: 16
+    - id: "digger"
+      name: "Digger"
+      task: "Break 50 dirt/sand/gravel"
+      type: "BREAK_DIRT"
+      target: 50
+      reward-points: 25
+      reward-item: "DIRT"
+      reward-amount: 16
+    - id: "fisher"
+      name: "Fisher"
+      task: "Catch 5 fish"
+      type: "FISH"
+      target: 5
+      reward-points: 35
+      reward-item: "COOKED_COD"
+      reward-amount: 4
+    - id: "smith"
+      name: "Smith"
+      task: "Smelt 20 items"
+      type: "SMELT"
+      target: 20
+      reward-points: 40
+      reward-item: "COAL"
+      reward-amount: 8
+    - id: "archer"
+      name: "Archer"
+      task: "Kill 10 mobs with bow"
+      type: "KILL_BOW"
+      target: 10
+      reward-points: 45
+      reward-item: "ARROW"
+      reward-amount: 16
+    - id: "traveler"
+      name: "Traveler"
+      task: "Travel 1000 blocks"
+      type: "WALK"
+      target: 1000
+      reward-points: 50
+      reward-item: "COMPASS"
+      reward-amount: 1
+    - id: "netherian"
+      name: "Netherian"
+      task: "Break 30 nether blocks"
+      type: "BREAK_NETHER"
+      target: 30
+      reward-points: 70
+      reward-item: "QUARTZ"
+      reward-amount: 2
+    - id: "challenger"
+      name: "Challenger"
+      task: "Kill 100 mobs"
+      type: "KILL_MOB"
+      target: 100
+      reward-points: 150
+      reward-item: "DIAMOND_SWORD"
+      reward-amount: 1
+
+tab:
+  header: "§6§lVanila SMP"
+  footer_format: "§7Uptime: §f%uptime% §8| §7Playtime: §f%playtime% §8| §7Rank: §e%rank% §7(%percent%%)"
+
+clearlag:
+  interval_minutes: 20
+  warn_seconds: [60, 30, 10, 5, 4, 3, 2, 1]
+  message: "§e[ClearLag] §fSemua item di ground telah dibersihkan!"
+
+home:
+  max_homes: 15
+  max_homes_op: 15
+  cooldown_seconds: 3
+
+tpa:
+  cooldown_seconds: 3
+
+auto_restart:
+  enabled: true
+  interval_hours: 2
+  warn_seconds: [60, 30, 10, 5, 4, 3, 2, 1]
+
+chat:
+  cooldown_seconds: 2
+  spam_kick_threshold: 5
+
+join_leave:
+  join_message: "§a[+] §f%player% joined Vanila SMP!"
+  leave_message: "§c[-] §f%player% left Vanila SMP."
+
+rtp:
+  max_radius: 5000
+  cooldown_seconds: 30
+
+anticheat:
+  enabled: true
+  max_speed: 0.8
+  max_fly_seconds: 5
+  auto_kick: true
